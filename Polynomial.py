@@ -42,13 +42,15 @@ class poly:
   def roots(self): 
     return self.roots
 
-
+Times = int(input("Choose how many times would you like to train? >>"))
 N = int(input("Choose the degree the equation will be: >>"))
 Level = int(input("\nChoose how hard(diverse) the root(s) will be: >>"))
 
-activity = poly(N, Level)
-print("\n", activity.product())
-print(f"\nTo know what is the answer, press space")
-
-kb.wait("space")
-print(activity.roots)
+while Times>0:
+  activity = poly(N, Level)
+  print("\n", activity.product())
+  print(f"\nTo know what is the answer, press space")
+  
+  kb.wait("space")
+  print(activity.roots)
+  Times-= 1
